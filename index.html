@@ -106,7 +106,7 @@ const SHAPES=[ // [type, outline, brightness, bloom start, bloom length, centre-
  ['leaf',P('50,89 61,90 69,96 75,106 62,100 53,97'),1,2.1,.5],
  ['leaf',P('45,90 55,90 53,100 49,110 46,99'),3,2.2,.5]
 ];
-const CHARS=['.:-;','+=*o','%&$S','#@MW'], W=100, H=150, CW=1.35, CH=1.95;
+const CHARS=['love','LOVE','%&$S','#@Y>'], W=100, H=150, CW=1.35, CH=1.95;
 function inside(x,y,p){let c=false;for(let i=0,j=p.length-1;i<p.length;j=i++){const[a,b]=p[i],[d,e]=p[j];if((b>y)!=(e>y)&&x<(d-a)*(y-b)/(e-b)+a)c=!c}return c}
 function segDist(x,y,a,b,c,d){const dx=c-a,dy=d-b,t=Math.max(0,Math.min(1,((x-a)*dx+(y-b)*dy)/(dx*dx+dy*dy)));return Math.hypot(x-a-t*dx,y-b-t*dy)}
 const edge=(x,y,p)=>Math.min(...p.map((q,i)=>segDist(x,y,...q,...p[(i+1)%p.length])));
